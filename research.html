@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Kianoosh Shokri">
+  <meta name="description" content="Research by Kianoosh Shokri in combinatorial designs, covering arrays, finite geometry, coding theory, and Latin square coloring.">
+  <title>Kianoosh Shokri | Research</title>
+  <link rel="canonical" href="https://kianoosh-shokri.com/research.html">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/research-katex/katex.min.css">
+  <link rel="stylesheet" href="research.css">
+  <script defer src="assets/research-katex/katex.min.js"></script>
+  <script defer src="research.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#research-content">Skip to research</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="research.html" class="active" aria-current="page">Research</a>
+  </nav>
+  <main id="research">
+    <header class="research-header">
+      <p class="research-byline"><a href="index.html">Kianoosh Shokri</a></p>
+      <h1>Research</h1>
+      <div class="downloads">
+        <a class="button primary" href="Research_Statement.pdf" download="Kianoosh_Shokri_Research_Statement.pdf">Download Research Statement (PDF)</a>
+      </div>
+    </header>
+    <article id="research-content">
+      <!-- Edit the text below. Keep math inside its existing math spans or divs.
+           The build reads this same HTML for the downloadable PDF. -->
+      <!-- RESEARCH START -->
+<section id="overview" class="research-intro"><h2>Exploring connections through open problems</h2>
+<p>Throughout my research, I have had the opportunity to work on open problems that could be addressed by combining different areas of mathematics. For example, my work on covering arrays has required the use of finite fields, finite geometry, and combinatorial designs to develop novel construction methods. I have also used properties of finite groups to systematically construct colorings that attain the chromatic number.</p>
+<p>Recently, I started a new research direction that combines coding theory and finite geometry. While working on different aspects of the open problem at the heart of this research, I realized how connections with graph theory and matrix theory, as well as probabilistic methods, could help tackle the problem.</p>
+<p>Exploring connections between different areas of mathematics, centered on an open problem, is what ignited my passion for research and continues to motivate me.</p>
+</section>
+
+<section id="covering-arrays" class="research-section"><h2>Covering arrays and combinatorial designs</h2>
+<h3 id="background">Background</h3>
+<p>Covering arrays are well-studied objects in combinatorial design theory. A strength-<span class="math inline">\(t\)</span> <em>covering array</em>, denoted by <span class="math inline">\(\operatorname{CA}(N;t,k,v)\)</span>, is an <span class="math inline">\(N\times k\)</span> array over an alphabet with <span class="math inline">\(v\)</span> symbols such that, in any set of <span class="math inline">\(t\)</span> columns, every <span class="math inline">\(t\)</span>-tuple over the alphabet occurs in at least one row. A central goal is to construct such arrays with as few rows as possible for fixed <span class="math inline">\(t\)</span>, <span class="math inline">\(k\)</span>, and <span class="math inline">\(v\)</span>.</p>
+<p>Finite fields and finite geometry play an important role in these constructions. One geometric approach uses pairs of <em>orthogoval</em> projective planes to construct strength-<span class="math inline">\(3\)</span> covering arrays. Two projective (affine) planes on the same point set are orthogoval if the intersection of any two lines, one from each plane, contains at most two points. The existence of such pairs of orthogoval projective planes has been established in several works, including independent proofs <span class="citation">[<a href="#ref-1" data-bib-key="Baker1994">1</a>, <a href="#ref-2" data-bib-key="Bruck1973">2</a>, <a href="#ref-3" data-bib-key="Colbourn2022Brett">3</a>, <a href="#ref-4" data-bib-key="Glynn1978">4</a>, <a href="#ref-5" data-bib-key="Hall1947">5</a>, <a href="#ref-6" data-bib-key="Dieter1984">6</a>, <a href="#ref-7" data-bib-key="Panario2020">7</a>, <a href="#ref-8" data-bib-key="Raaphorst2014">8</a>, <a href="#ref-9" data-bib-key="Veblen">9</a>]</span>.</p>
+<h3 id="geometric-approach-and-the-main-result">Geometric approach and the main result</h3>
+<p>In joint work with Lucia Moura and Brett Stevens, we extend the concept of orthogoval projective planes to a property involving Möbius planes in <span class="math inline">\(\operatorname{PG}(3,q)\)</span>. We say that <span class="math inline">\(m\)</span> (truncated) Möbius planes on the same point set are <em>anti-cocircular</em> if the intersection of any <span class="math inline">\(m\)</span> circles, one from each plane, contains at most three points.</p>
+<p>We prove the existence of three anti-cocircular truncated Möbius planes for every odd prime power <span class="math inline">\(q\)</span>. This geometric structure enables the construction of strength-<span class="math inline">\(4\)</span> covering arrays. For <span class="math inline">\(q\geq 11\)</span>, the arrays in our reported comparison use almost 25% fewer rows than the previously best-known arrays with the same parameters. Their structure also makes them useful as ingredients in recursive constructions.</p>
+<p>Our results suggest possible analogues in higher-dimensional projective geometries, with potential applications to covering arrays of higher strength. These results are available on arXiv&nbsp;<span class="citation">[<a href="#ref-10" data-bib-key="ACTM2025">10</a>]</span>.</p>
+<h3 id="recursive-methods-and-ingredients">Recursive methods and ingredients</h3>
+<p>Another part of my research, in joint work with Lucia Moura, concerns strength-<span class="math inline">\(3\)</span> covering arrays. Arrays obtained from a pair of orthogoval projective planes have a useful structure for recursive constructions: the underlying construction vertically concatenates two strength-<span class="math inline">\(2\)</span> orthogonal arrays to obtain strength-<span class="math inline">\(3\)</span> coverage.</p>
+<p>Taking advantage of this structure, we construct new families by horizontally concatenating multiple copies of the original strength-<span class="math inline">\(3\)</span> array. We then complete the coverage by adding carefully chosen ingredient arrays as part of a general recursive construction. In certain cases, these ingredients introduce systematic redundancy among the rows, allowing redundant rows to be removed and the size of the resulting array to be reduced.</p>
+<p>These families improve previously known upper bounds for several covering-array parameters. The improvements rely on properties inherited from finite fields and finite geometry. These results were published in the <em>Journal of Combinatorial Designs</em> in 2025 <span class="citation">[<a href="#ref-11" data-bib-key="SM2024">11</a>]</span>.</p>
+<h3 id="covering-perfect-hash-families-and-a-generalization-of-bushs-construction">Covering perfect hash families and a generalization of Bush’s construction</h3>
+<p>A <em>covering perfect hash family</em>, denoted by <span class="math inline">\(\operatorname{CPHF}(N;k,q,t)\)</span>, is an <span class="math inline">\(N\times k\)</span> array over <span class="math inline">\(\mathbb{F}_q^t\)</span> such that, in any set of <span class="math inline">\(t\)</span> columns, the entries in at least one row are linearly independent over <span class="math inline">\(\mathbb{F}_q\)</span>. Covering perfect hash families provide a compact representation of certain covering arrays.</p>
+<p>A pair of orthogoval projective planes gives a <span class="math inline">\(\operatorname{CPHF}(2;q^2+q+1,q,3)\)</span>. Our construction of three anti-cocircular truncated Möbius planes gives a <span class="math inline">\(\operatorname{CPHF}(3;(q^2+1)/2,q,4)\)</span> for odd prime powers <span class="math inline">\(q\)</span>.</p>
+<p>Motivated by these results, in joint work with Lucia Moura and Brett Stevens, we construct a <span class="math display">\[
+\operatorname{CPHF}\bigl((n-1)(t-1)+1;q^n+1,q,t\bigr)
+\]</span> for any prime power <span class="math inline">\(q\)</span> and positive integer <span class="math inline">\(n\)</span> satisfying <span class="math inline">\(q^n+1\geq t\geq 2\)</span> and <span class="math inline">\(q\geq (n-1)(t-1)+1\)</span>.</p>
+<p>The resulting covering arrays improve known upper bounds for several parameter sets, with particularly substantial improvements at higher strengths. An important feature is that, when <span class="math inline">\(n=1\)</span>, the construction recovers Bush’s classical construction of orthogonal arrays <span class="citation">[<a href="#ref-12" data-bib-key="Bush">12</a>]</span>. These results are available on arXiv <span class="citation">[<a href="#ref-13" data-bib-key="ShokriMouraStevens2026Bush">13</a>]</span>.</p>
+</section>
+
+<section id="latin-squares" class="research-section"><h2>Latin squares and graph coloring</h2>
+<p>My research on Latin squares began with my M.Sc. thesis, in which I studied colorings of Latin squares arising from finite groups. For a group Cayley table <span class="math inline">\(L\)</span>, I examined its chromatic number <span class="math inline">\(\chi(L)\)</span>: the minimum number of colors needed so that no two cells sharing a row, a column, or a symbol receive the same color. I studied the connections between <span class="math inline">\(\chi(L)\)</span>, complete mappings, and transversals.</p>
+<p>In my master’s thesis, I determined <span class="math inline">\(\chi(L)\)</span> for several families, including <span class="math inline">\(\chi(L_{D_p})=2p+2\)</span> for primes <span class="math inline">\(p&gt;3\)</span> and <span class="math inline">\(\chi(L_{Q_{4m}})=4m+2\)</span> for odd <span class="math inline">\(m\)</span>, and identified open cases for groups without complete mappings.</p>
+<p>Recently, in joint work with Masoomeh Akbari, we extended the dihedral-group result to all odd <span class="math inline">\(n\)</span>, proving that <span class="math display">\[
+\chi(L_{D_n})=2n+2,
+\]</span> where <span class="math inline">\(D_n\)</span> denotes the dihedral group of order <span class="math inline">\(2n\)</span>. This result is available on arXiv <span class="citation">[<a href="#ref-14" data-bib-key="ShokriAkbari2026Dihedral">14</a>]</span>.</p>
+</section>
+
+<section id="references" class="research-section"><h2>References</h2>
+<ol type="1" class="reference-list">
+<li id="ref-1" data-bib-key="Baker1994">R. D. Baker, J. M. N. Brown, G. L. Ebert, and J. C. Fisher. Projective bundles. <em>Bulletin of the Belgian Mathematical Society – Simon Stevin</em>, 1(3):329–336, 1994.</li>
+<li id="ref-2" data-bib-key="Bruck1973">R. H. Bruck. Circle geometry in higher dimensions. II. <em>Geometriae Dedicata</em>, 2:133–188, 1973.</li>
+<li id="ref-3" data-bib-key="Colbourn2022Brett">C. J. Colbourn, C. Ingalls, J. Jedwab, M. Saaltink, K. W. Smith, and B. Stevens. Sets of mutually orthogoval projective and affine planes. <em>Combinatorial Theory</em>, 4(1), Article 8, 21 pp., 2024. <a href="https://doi.org/10.5070/C64163845">https://doi.org/10.5070/C64163845</a></li>
+<li id="ref-4" data-bib-key="Glynn1978">D. G. Glynn. <em>Finite projective planes and related combinatorial systems</em>. Ph.D. thesis, University of Adelaide, 1978.</li>
+<li id="ref-5" data-bib-key="Hall1947">M. Hall, Jr. Cyclic projective planes. <em>Duke Mathematical Journal</em>, 14:1079–1090, 1947.</li>
+<li id="ref-6" data-bib-key="Dieter1984">D. Jungnickel and K. Vedder. On the geometry of planar difference sets. <em>European Journal of Combinatorics</em>, 5(2):143–148, 1984.</li>
+<li id="ref-7" data-bib-key="Panario2020">D. Panario, M. Saaltink, B. Stevens, and D. Wevrick. An extension of a construction of covering arrays. <em>Journal of Combinatorial Designs</em>, 28(11):842–861, 2020. <a href="https://doi.org/10.1002/jcd.21747">https://doi.org/10.1002/jcd.21747</a></li>
+<li id="ref-8" data-bib-key="Raaphorst2014">S. Raaphorst, L. Moura, and B. Stevens. A construction for strength-3 covering arrays from linear feedback shift register sequences. <em>Designs, Codes and Cryptography</em>, 73(3):949–968, 2014. <a href="https://doi.org/10.1007/s10623-013-9835-2">https://doi.org/10.1007/s10623-013-9835-2</a></li>
+<li id="ref-9" data-bib-key="Veblen">O. Veblen and J. W. Young. <em>Projective geometry. Vol. 1</em>. Blaisdell Publishing Co. [Ginn and Co.], 1938.</li>
+<li id="ref-10" data-bib-key="ACTM2025">K. Shokri, L. Moura, and B. Stevens. Existence of 3 anti-cocircular truncated Möbius planes and constructions of strength-4 covering arrays. Preprint, arXiv:2510.13122, 2026. <a href="https://arxiv.org/abs/2510.13122">https://arxiv.org/abs/2510.13122</a></li>
+<li id="ref-11" data-bib-key="SM2024">K. Shokri and L. Moura. New families of strength-3 covering arrays using linear feedback shift register sequences. <em>Journal of Combinatorial Designs</em>, 33(4):156–171, 2025. <a href="https://doi.org/10.1002/jcd.21963">https://doi.org/10.1002/jcd.21963</a></li>
+<li id="ref-12" data-bib-key="Bush">K. A. Bush. Orthogonal arrays of index unity. <em>Annals of Mathematical Statistics</em>, 23:426–434, 1952. <a href="https://doi.org/10.1214/aoms/1177729387">https://doi.org/10.1214/aoms/1177729387</a></li>
+<li id="ref-13" data-bib-key="ShokriMouraStevens2026Bush">K. Shokri, L. Moura, and B. Stevens. Covering Perfect Hash Families from a Generalization of Bush’s Orthogonal Array Construction. Preprint, arXiv:2612.15106, 2026. <a href="https://arxiv.org/abs/2612.15106">https://arxiv.org/abs/2612.15106</a></li>
+<li id="ref-14" data-bib-key="ShokriAkbari2026Dihedral">K. Shokri and M. Akbari. On the Chromatic Number of Cayley Tables of Dihedral Groups. Preprint, arXiv:2611.13274, 2026. <a href="https://arxiv.org/abs/2611.13274">https://arxiv.org/abs/2611.13274</a></li>
+</ol>
+</section>
+      <!-- RESEARCH END -->
+    </article>
+    <footer class="research-footer"><a href="index.html">Back to Home</a></footer>
+  </main>
+</body>
+</html>

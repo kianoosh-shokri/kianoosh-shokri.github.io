@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build a static HTML site and its self-contained LaTeX and PDF CV.
 
-Edit index.html, then run: python3 generate_cv.py
+Edit index.html (CV) or research.html (research statement), then run:
+python3 generate_cv.py
 Requires Pandoc and a LaTeX engine (pdflatex by default, or tectonic).
 """
 from pathlib import Path
@@ -66,6 +67,10 @@ def build(engine: str, output: Path) -> None:
         elif (output / "profile.jpg").is_file():
             (output / "profile.jpg").unlink()
         (output / ".nojekyll").touch()
+    # Research has its own source and template; the CV conversion above stays intact.
+    if (ROOT / "research.html").is_file():
+        from generate_research import build as build_research
+        build_research(engine, output)
     print(f"Website and CV ready in {output}")
 
 if __name__ == "__main__":
