@@ -71,6 +71,10 @@ def build(engine: str, output: Path) -> None:
     if (ROOT / "research.html").is_file():
         from generate_research import build as build_research
         build_research(engine, output)
+    # Teaching has its own source and template, with two separate PDF exports.
+    if (ROOT / "teaching.html").is_file():
+        from generate_teaching import build as build_teaching
+        build_teaching(engine, output)
     print(f"Website and CV ready in {output}")
 
 if __name__ == "__main__":
