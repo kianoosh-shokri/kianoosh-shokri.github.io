@@ -46,7 +46,7 @@
       panel.hidden = !open;
     };
     item.setOpen = setOpen;
-    setOpen(false);
+    setOpen(section.id === 'overview');;
     button.addEventListener('click', () => setOpen(button.getAttribute('aria-expanded') !== 'true'));
     items.push(item);
   }
