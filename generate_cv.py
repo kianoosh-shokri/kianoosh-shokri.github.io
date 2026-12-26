@@ -75,6 +75,9 @@ def build(engine: str, output: Path) -> None:
     if (ROOT / "teaching.html").is_file():
         from generate_teaching import build as build_teaching
         build_teaching(engine, output)
+    if (ROOT / "courses.html").is_file():
+        from generate_courses import build as build_courses
+        build_courses(output)
     print(f"Website and CV ready in {output}")
 
 if __name__ == "__main__":
