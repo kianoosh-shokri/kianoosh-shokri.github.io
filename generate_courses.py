@@ -253,6 +253,10 @@ def build(output: Path) -> None:
             encoding="utf-8",
         )
     (output / "courses.html").write_text(rendered, encoding="utf-8")
+    # Winter 2027 is an optional extra page. Leave the shared lecture files in place.
+    if (ROOT / "mat1320-winter-2027.html").is_file():
+        from winter2027 import publish_course
+        publish_course(ROOT, output)
     print(f"Course materials ready: {len(assets)} linked in {output / 'courses.html'}")
 
 
